@@ -1,12 +1,12 @@
 Summary:	A places plugin for the Xfce panel
 Summary(pl.UTF-8):	Wtyczka places dla panelu Xfce
 Name:		xfce4-places-plugin
-Version:	1.9.0
+Version:	1.9.1
 Release:	1
 License:	GPL v2
 Group:		X11/Applications
 Source0:	https://archive.xfce.org/src/panel-plugins/xfce4-places-plugin/1.9/%{name}-%{version}.tar.xz
-# Source0-md5:	4c5521c951177d5bdc1d635241fd8712
+# Source0-md5:	9bb3231b54eee61c09f70eac58743abb
 URL:		https://goodies.xfce.org/projects/panel-plugins/xfce4-places-plugin
 BuildRequires:	Thunar-devel >= 1.8.9
 BuildRequires:	exo-devel >= 4.16.0
